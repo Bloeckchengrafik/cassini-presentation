@@ -1,0 +1,16 @@
+{
+  "name": "cassini-presentation",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "slides": "node scripts/generate-slides.mjs",
+    "dev": "npm run slides && slidev --open",
+    "build": "npm run slides && slidev build",
+    "export": "npm run slides && slidev export"
+  },
+  "dependencies": {
+    "@slidev/cli": "^52.2.5",
+    "@slidev/theme-default": "latest",
+    "yaml": "^2.8.1"
+  }
+}
