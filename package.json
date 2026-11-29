@@ -5,7 +5,7 @@
   "scripts": {
     "slides": "node scripts/generate-slides.mjs",
     "dev": "npm run slides && slidev --open",
-    "build": "npm run slides && slidev build",
+    "build": "npm run slides && slidev build && mkdir -p dist/frames && cp -r frames/* dist/frames/",
     "export": "npm run slides && slidev export"
   },
   "dependencies": {
